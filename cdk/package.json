@@ -1,0 +1,22 @@
+{
+  "name": "s3-kick-lambda-image-exif-cdk",
+  "version": "1.0.0",
+  "description": "CDK stack for image-exif-extractor",
+  "scripts": {
+    "build": "tsc",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy",
+    "diff": "cdk diff",
+    "destroy": "cdk destroy"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.183.0",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "aws-cdk": "^2.183.0",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+
+# Build outputs
+lambda/dist/
+cdk/dist/
+cdk/cdk.out/
+
+# TypeScript
+*.js.map
+*.d.ts.map
+
+# CDK
+*.asset.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Env
+.env
+.env.*
